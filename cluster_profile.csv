@@ -1,0 +1,5 @@
+Cluster,Customer_Count,Recency,Frequency,Monetary,Segment
+0,3054,42.7,3.68,1359.05,High-Value
+1,1067,247.08,1.55,480.62,Regular
+2,13,6.38,82.54,127338.31,Occasional
+3,204,14.5,22.33,12709.09,At-Risk
